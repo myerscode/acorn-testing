@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/acorn-testing-banner-dark.png">
+  <img alt="acorn-testing" src="art/acorn-testing-banner-light.png">
+</picture>
+
 [![Latest Stable Version](https://poser.pugx.org/myerscode/acorn-testing/v/stable)](https://packagist.org/packages/myerscode/acorn-testing)
 [![Total Downloads](https://poser.pugx.org/myerscode/acorn-testing/downloads)](https://packagist.org/packages/myerscode/acorn-testing)
 [![PHP Version Require](http://poser.pugx.org/myerscode/acorn-testing/require/php)](https://packagist.org/packages/myerscode/acorn-testing)
