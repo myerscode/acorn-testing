@@ -10,10 +10,6 @@
 [![Tests](https://github.com/myerscode/acorn-testing/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/myerscode/acorn-testing/actions/workflows/tests.yml)
 [![codecov](https://codecov.io/gh/myerscode/acorn-testing/graph/badge.svg)](https://codecov.io/gh/myerscode/acorn-testing)
 
-# Acorn Testing Framework
-
-> Easily test Acorn apps!
-
 ## Requirements
 
 - PHP 8.5 or higher
